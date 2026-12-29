@@ -1,6 +1,6 @@
 # RankForge AI
 
-SEO/AEO blog growth system by AI10X — misquote evidence, competitor displacement, and schema fixes for blog content.
+Your blog is invisible in AI answers and search? This SEO/AEO blog growth system by AI10X helps you spot misquotes, competitor gaps, and schema errors so your posts are clearer to find and cite — misquote evidence, competitor displacement, and schema fixes for blog content.
 
 ## Who it is for
 Bloggers, content marketers, and small businesses that want their posts structured for search engines and AI answer engines.
